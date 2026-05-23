@@ -1,0 +1,13 @@
+face-recognition
+facenet_pytorch
+numpy
+pandas
+Pillow
+scikit-learn
+scipy
+six
+torch
+torchvision
+tqdm
+transformers
+pytorch_transformers
